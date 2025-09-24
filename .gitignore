@@ -1,0 +1,24 @@
+# Generated files
+*.apk
+*.aab
+*.ap_
+*.zip
+*.iml
+
+# Build folders
+/build
+/app/build
+.gradle
+
+# Local configuration
+local.properties
+.idea/
+.DS_Store
+/captures
+.externalNativeBuild
+
+# Secrets and local properties
+gradle.properties
+*.jks
+*.p12
+*.pem

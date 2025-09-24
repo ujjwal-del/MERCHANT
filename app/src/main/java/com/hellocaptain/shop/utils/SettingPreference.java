@@ -1,0 +1,223 @@
+package com.hellocaptain.shop.utils;
+
+import android.content.Context;
+import android.content.SharedPreferences;
+
+import com.hellocaptain.shop.constants.Constant;
+
+
+public class SettingPreference {
+
+    private static String CURRENCY = "$";
+    private static String ABOUTUS = "ABOUTUS";
+    private static String EMAIL = "EMAIL";
+    private static String PHONE = "PHONE";
+    private static String WEBSITE = "WEBSITE";
+    private static String PAYPALKEY = "PAYPAL";
+    private static String STRIPEACTIVE = "STRIPEACTIVE";
+    private static String PAYPALMODE = "PAYPALMODE";
+    private static String PAYPALACTIVE = "PAYPALACTIVE";
+    private static String CURRENCYTEXT = "CURRENCYTEXT";
+    private static String RAZORKEY = "RAZORPAY";
+    private static String FWAVEKEY = "FLUTTERWAVE";
+    private static String FWAVEACTIVE = "FWAVEACTIVE";
+    private static String FWAVEENCKEY = "FLUTTERWAVEENCRYPTION";
+    private static String RAZORMODE = "RAZORMODE";
+    private static String FWAVEMODE = "FWAVEMODE";
+    private static String RAZORACTIVE = "RAZORACTIVE";
+    private static String FCM = "APPFCM";
+
+    private static String PAYUDEBUG = "PAYUDEBUG";
+    private static String PAYUMERCHANTKEY = "PAYUMERCHANTKEY";
+    private static String PAYUMERCHANTID = "PAYUMERCHANTID";
+    private static String PAYUSALT = "PAYUSALT";
+    private static String PAYUACTIVE = "0";
+    private static String STRIPEPUBLISH = "0";
+    private static String DECIMAL = "DECIMAL";
+
+    private SharedPreferences pref;
+
+    private SharedPreferences.Editor editor;
+
+    public SettingPreference(Context context) {
+        pref = context.getSharedPreferences(Constant.PREF_NAME, Context.MODE_PRIVATE);
+    }
+
+    public void updatePayuActive(String string) {
+        editor = pref.edit();
+        editor.putString(PAYUACTIVE, string);
+        editor.commit();
+    }
+
+    public void updateDecimal(String string) {
+        editor = pref.edit();
+        editor.putString(DECIMAL, string);
+        editor.commit();
+    }
+
+    public void updateStripepublish(String string) {
+        editor = pref.edit();
+        editor.putString(STRIPEPUBLISH, string);
+        editor.commit();
+    }
+
+    public void updatePayudebug(String string) {
+        editor = pref.edit();
+        editor.putString(PAYUDEBUG, string);
+        editor.commit();
+    }
+
+    public void updatePayusalt(String string) {
+        editor = pref.edit();
+        editor.putString(PAYUSALT, string);
+        editor.commit();
+    }
+
+    public void updatePayumerchantkey(String string) {
+        editor = pref.edit();
+        editor.putString(PAYUMERCHANTKEY, string);
+        editor.commit();
+    }
+
+    public void updatePayumerchantid(String string) {
+        editor = pref.edit();
+        editor.putString(PAYUMERCHANTID, string);
+        editor.commit();
+    }
+
+    public void updateCurrency(String string) {
+        editor = pref.edit();
+        editor.putString(CURRENCY, string);
+        editor.commit();
+    }
+
+    public void updateFlutterWave(String string) {
+        editor = pref.edit();
+        editor.putString(FWAVEKEY, string);
+        editor.commit();
+    }
+    public void updateFcm(String string) {
+        editor = pref.edit();
+        editor.putString(FCM, string);
+        editor.commit();
+    }
+    public void updateFlutterWaveEnc(String string) {
+        editor = pref.edit();
+        editor.putString(FWAVEENCKEY, string);
+        editor.commit();
+    }
+    public void updateRazorPay(String string) {
+        editor = pref.edit();
+        editor.putString(RAZORKEY, string);
+        editor.commit();
+    }
+
+    public void updaterazoractive(String string) {
+        editor = pref.edit();
+        editor.putString(RAZORACTIVE, string);
+        editor.commit();
+    }
+
+    public void updaterazormode(String string) {
+        editor = pref.edit();
+        editor.putString(RAZORMODE, string);
+        editor.commit();
+    }
+
+    public void updatefwaveactive(String string) {
+        editor = pref.edit();
+        editor.putString(FWAVEACTIVE, string);
+        editor.commit();
+    }
+
+    public void updatefwavemode(String string) {
+        editor = pref.edit();
+        editor.putString(FWAVEMODE, string);
+        editor.commit();
+    }
+
+    public void updatePaypal(String string) {
+        editor = pref.edit();
+        editor.putString(PAYPALKEY, string);
+        editor.commit();
+    }
+
+    public void updateabout(String string) {
+        editor = pref.edit();
+        editor.putString(ABOUTUS, string);
+        editor.commit();
+    }
+
+    public void updateemail(String string) {
+        editor = pref.edit();
+        editor.putString(EMAIL, string);
+        editor.commit();
+    }
+
+    public void updatephone(String string) {
+        editor = pref.edit();
+        editor.putString(PHONE, string);
+        editor.commit();
+    }
+
+    public void updateweb(String string) {
+        editor = pref.edit();
+        editor.putString(WEBSITE, string);
+        editor.commit();
+    }
+
+    public void updatepaypalactive(String string) {
+        editor = pref.edit();
+        editor.putString(PAYPALACTIVE, string);
+        editor.commit();
+    }
+
+    public void updatepaypalmode(String string) {
+        editor = pref.edit();
+        editor.putString(PAYPALMODE, string);
+        editor.commit();
+    }
+
+    public void updatestripeactive(String string) {
+        editor = pref.edit();
+        editor.putString(STRIPEACTIVE, string);
+        editor.commit();
+    }
+
+    public void updatecurrencytext(String string) {
+        editor = pref.edit();
+        editor.putString(CURRENCYTEXT, string);
+        editor.commit();
+    }
+
+    public String[] getSetting() {
+
+        String[] settingan = new String[25];
+        settingan[0] = pref.getString(CURRENCY, "$");
+        settingan[1] = pref.getString(ABOUTUS, "");
+        settingan[2] = pref.getString(EMAIL, "");
+        settingan[3] = pref.getString(PHONE, "");
+        settingan[4] = pref.getString(WEBSITE, "");
+        settingan[5] = pref.getString(PAYPALKEY, "");
+        settingan[6] = pref.getString(PAYPALACTIVE, "0");
+        settingan[7] = pref.getString(STRIPEACTIVE, "0");
+        settingan[8] = pref.getString(PAYPALMODE, "1");
+        settingan[9] = pref.getString(CURRENCYTEXT, "USD");
+        settingan[10] = pref.getString(PAYUDEBUG, "0");
+        settingan[11] = pref.getString(PAYUMERCHANTKEY, "1234");
+        settingan[12] = pref.getString(PAYUMERCHANTID, "1234");
+        settingan[13] = pref.getString(PAYUSALT, "1234");
+        settingan[14] = pref.getString(PAYUACTIVE, "0");
+        settingan[15] = pref.getString(STRIPEPUBLISH, "0");
+        settingan[16] = pref.getString(DECIMAL, "0");
+        settingan[17] = pref.getString(FWAVEKEY, "");
+        settingan[18] = pref.getString(FWAVEENCKEY, "");
+        settingan[19] = pref.getString(FWAVEACTIVE, "0");
+        settingan[20] = pref.getString(FWAVEMODE, "1");
+        settingan[21] = pref.getString(RAZORKEY, "");
+        settingan[22] = pref.getString(RAZORACTIVE, "0");
+        settingan[23] = pref.getString(RAZORMODE, "1");
+        settingan[24] = pref.getString(FCM, "");
+        return settingan;
+    }
+}

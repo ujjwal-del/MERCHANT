@@ -1,0 +1,51 @@
+
+buildscript {
+    repositories {
+        mavenCentral()
+        google()
+        maven {
+            url 'https://oss.sonatype.org/content/repositories/snapshots/'
+        }
+        jcenter()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.10.1'
+        classpath 'com.jakewharton:butterknife-gradle-plugin:10.2.1'
+        classpath 'com.google.gms:google-services:4.3.15'
+        classpath 'io.realm:realm-gradle-plugin:10.18.0'
+    }
+}
+
+allprojects {
+    repositories {
+        maven {
+            url 'https://api.mapbox.com/downloads/v2/releases/maven'
+            authentication {
+                basic(BasicAuthentication)
+            }
+            credentials {
+                username = 'mapbox'
+                password = project.properties['MAPBOX_DOWNLOADS_TOKEN'] ?: ""
+            }
+        }
+        google()
+        maven { url 'https://jitpack.io' }
+        maven {
+            url 'https://oss.sonatype.org/content/repositories/snapshots/'
+        }
+        mavenCentral()
+        maven {
+            url  "https://cardinalcommerceprod.jfrog.io/artifactory/android"
+            credentials {
+                username paypalUsername
+                password paypalPassword
+            }
+        }
+        jcenter()
+    }
+
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

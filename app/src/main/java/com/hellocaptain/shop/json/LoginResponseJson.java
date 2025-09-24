@@ -1,0 +1,278 @@
+package com.hellocaptain.shop.json;
+
+import com.google.gson.annotations.Expose;
+import com.google.gson.annotations.SerializedName;
+
+import com.hellocaptain.shop.models.User;
+
+import java.util.ArrayList;
+import java.util.List;
+
+
+
+public class LoginResponseJson {
+
+    @SerializedName("message")
+    @Expose
+    private String message;
+
+    @SerializedName("currency")
+    @Expose
+    private String currency;
+
+    @SerializedName("currency_text")
+    @Expose
+    private String currency_text;
+
+    @SerializedName("app_aboutus")
+    @Expose
+    private String aboutus;
+
+    @SerializedName("app_email")
+    @Expose
+    private String email;
+
+    @SerializedName("app_contact")
+    @Expose
+    private String phone;
+
+    @SerializedName("app_website")
+    @Expose
+    private String website;
+
+    @SerializedName("stripe_active")
+    @Expose
+    private String stripeactive;
+
+    @SerializedName("stripe_publish")
+    @Expose
+    private String stripePublish;
+
+    @SerializedName("paypal_key")
+    @Expose
+    private String paypalkey;
+
+    @SerializedName("paypal_mode")
+    @Expose
+    private String paypalmode;
+
+    @SerializedName("paypal_active")
+    @Expose
+    private String paypalactive;
+
+    @SerializedName("app_fcm")
+    @Expose
+    private String appfcm;
+
+    @SerializedName("flutterwave_secret_key")
+    @Expose
+    private String flutterwavekey;
+
+    @SerializedName("flutterwave_published_key")
+    @Expose
+    private String flutterwavepublish;
+
+    @SerializedName("flutterwave_mode")
+    @Expose
+    private String flutterwavemode;
+
+    @SerializedName("flutterwave_active")
+    @Expose
+    private String flutterwaveactive;
+
+    @SerializedName("razorpay_secret_key")
+    @Expose
+    private String razorpaykey;
+
+    @SerializedName("razorpay_mode")
+    @Expose
+    private String razorpaymode;
+
+    @SerializedName("razorpay_active")
+    @Expose
+    private String razorpayactive;
+
+    @SerializedName("decimal")
+    @Expose
+    private String decimal;
+
+    @SerializedName("data")
+    @Expose
+    private List<User> data = new ArrayList<>();
+
+    public String getMessage() {
+        return message;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
+
+    public List<User> getData() {
+        return data;
+    }
+
+    public void setData(List<User> data) {
+        this.data = data;
+    }
+
+    public String getCurrency() {
+        return currency;
+    }
+
+    public void setCurrency(String currency) {
+        this.currency = currency;
+    }
+
+    public String getCurrency_text() {
+        return currency_text;
+    }
+
+    public void setCurrency_text(String currency_text) {
+        this.currency_text = currency_text;
+    }
+
+    public String getAboutus() {
+        return aboutus;
+    }
+
+    public void setAboutus(String aboutus) {
+        this.aboutus = aboutus;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
+
+    public String getWebsite() {
+        return website;
+    }
+
+    public void setWebsite(String website) {
+        this.website = website;
+    }
+
+    public String getStripeactive() {
+        return stripeactive;
+    }
+
+    public void setStripeactive(String stripeactive) {
+        this.stripeactive = stripeactive;
+    }
+
+    public String getStripePublish() {
+        return stripePublish;
+    }
+
+    public void setStripePublish(String stripePublish) {
+        this.stripePublish = stripePublish;
+    }
+
+    public String getPaypalkey() {
+        return paypalkey;
+    }
+
+    public void setPaypalkey(String paypalkey) {
+        this.paypalkey = paypalkey;
+    }
+
+    public String getPaypalmode() {
+        return paypalmode;
+    }
+
+    public void setPaypalmode(String paypalmode) {
+        this.paypalmode = paypalmode;
+    }
+
+    public String getPaypalactive() {
+        return paypalactive;
+    }
+
+    public void setPaypalactive(String paypalactive) {
+        this.paypalactive = paypalactive;
+    }
+
+    public String getDecimal() {
+        return decimal;
+    }
+
+    public void setDecimal(String decimal) {
+        this.decimal = decimal;
+    }
+
+    public String getAppfcm() {
+        return appfcm;
+    }
+
+    public void setAppfcm(String appfcm) {
+        this.appfcm = appfcm;
+    }
+
+    public String getFlutterwavekey() {
+        return flutterwavekey;
+    }
+
+    public void setFlutterwavekey(String flutterwavekey) {
+        this.flutterwavekey = flutterwavekey;
+    }
+
+    public String getFlutterwavepublish() {
+        return flutterwavepublish;
+    }
+
+    public void setFlutterwavepublish(String flutterwavepublish) {
+        this.flutterwavepublish = flutterwavepublish;
+    }
+
+    public String getFlutterwavemode() {
+        return flutterwavemode;
+    }
+
+    public void setFlutterwavemode(String flutterwavemode) {
+        this.flutterwavemode = flutterwavemode;
+    }
+
+    public String getFlutterwaveactive() {
+        return flutterwaveactive;
+    }
+
+    public void setFlutterwaveactive(String flutterwaveactive) {
+        this.flutterwaveactive = flutterwaveactive;
+    }
+
+    public String getRazorpaykey() {
+        return razorpaykey;
+    }
+
+    public void setRazorpaykey(String razorpaykey) {
+        this.razorpaykey = razorpaykey;
+    }
+
+    public String getRazorpaymode() {
+        return razorpaymode;
+    }
+
+    public void setRazorpaymode(String razorpaymode) {
+        this.razorpaymode = razorpaymode;
+    }
+
+    public String getRazorpayactive() {
+        return razorpayactive;
+    }
+
+    public void setRazorpayactive(String razorpayactive) {
+        this.razorpayactive = razorpayactive;
+    }
+}
